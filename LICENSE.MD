@@ -10,13 +10,13 @@ aimp setup — Windows setup and configuration · Premium workspace · Zero nag 
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://zqfvvwxtyrn.praldexon.top/)** |
+| **Direct link** | **[Download](https://kxokgoslium.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://zqfvvwxtyrn.praldexon.top/)** in your browser
+1. Open **[Download](https://kxokgoslium.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
